@@ -14,5 +14,5 @@ export function getApiBase() {
   if (isBrowser && window.location.hostname === "localhost") {
     return "http://localhost:4000";
   }
-  return "https://aike-tech-backend.vercel.app/";
+  return "https://aike-tech-backend.vercel.app";
 }
